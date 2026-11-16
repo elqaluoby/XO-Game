@@ -16,17 +16,17 @@ A polished, modern, and minimal **Tic-Tac-Toe (XO)** game built with **Flutter**
   <table>
     <tr>
       <td align="center" width="33%">
-        <b>🎯 Active Gameplay</b><br/>
+        <b> Active Gameplay</b><br/>
         <sub style="color: #64748B">Turn indicator & live match</sub><br/><br/>
         <img src="screenshots/gameplay.png" alt="XO Game - Active Gameplay" width="260"/>
       </td>
       <td align="center" width="33%">
-        <b>🏆 Player X Victory</b><br/>
+        <b> Player X Victory</b><br/>
         <sub style="color: #64748B">Winning line highlight & trophy banner</sub><br/><br/>
         <img src="screenshots/player_x_win.png" alt="XO Game - Player X Win" width="260"/>
       </td>
       <td align="center" width="33%">
-        <b>🎉 Player O Victory</b><br/>
+        <b> Player O Victory</b><br/>
         <sub style="color: #64748B">Vertical win detection & rematch prompt</sub><br/><br/>
         <img src="screenshots/player_o_win.png" alt="XO Game - Player O Win" width="260"/>
       </td>
@@ -36,20 +36,20 @@ A polished, modern, and minimal **Tic-Tac-Toe (XO)** game built with **Flutter**
 
 ---
 
-## ✨ Features
+##  Features
 
-- **⚡ Instant Single-Screen Launch**: Zero splash screens, complex menus, or deep navigation. The game board is ready the instant the app opens.
-- **🎨 Simple Colored Design**: Modern Material 3 palette featuring Royal Blue for Player X, Crimson Red for Player O, and Soft Violet for Draws.
-- **👥 Two-Player Pass & Play**: Smooth local turns on the same device with interactive indicators showing whose move it is.
-- **🏅 Intelligent Win & Draw Detection**: Instantly detects rows, columns, and diagonal lines. Winning cells glow with an animated accent border and tinted background.
-- **📊 Session Scoreboard**: Tracks Player X wins, Player O wins, and Draws across multiple rounds.
-- **🔄 In-Screen Controls**: Quick **"Play Again" / "Restart Round"** actions and a **"Reset Scores"** button to start a fresh tournament without leaving the board.
-- **📱 Responsive & Safe Layout**: Works seamlessly across mobile phones, tablets, foldable devices, and desktop viewports without layout overflows.
-- **📦 Zero External Dependencies**: Built exclusively with the Flutter SDK (`flutter/material.dart`).
+- ** Instant Single-Screen Launch**: Zero splash screens, complex menus, or deep navigation. The game board is ready the instant the app opens.
+- ** Simple Colored Design**: Modern Material 3 palette featuring Royal Blue for Player X, Crimson Red for Player O, and Soft Violet for Draws.
+- ** Two-Player Pass & Play**: Smooth local turns on the same device with interactive indicators showing whose move it is.
+- ** Intelligent Win & Draw Detection**: Instantly detects rows, columns, and diagonal lines. Winning cells glow with an animated accent border and tinted background.
+- ** Session Scoreboard**: Tracks Player X wins, Player O wins, and Draws across multiple rounds.
+- ** In-Screen Controls**: Quick **"Play Again" / "Restart Round"** actions and a **"Reset Scores"** button to start a fresh tournament without leaving the board.
+- ** Responsive & Safe Layout**: Works seamlessly across mobile phones, tablets, foldable devices, and desktop viewports without layout overflows.
+- ** Zero External Dependencies**: Built exclusively with the Flutter SDK (`flutter/material.dart`).
 
 ---
 
-## 🏗️ Project Architecture & Structure
+##  Project Architecture & Structure
 
 The codebase is organized cleanly following Flutter engineering best practices, separating constants, domain models, screens, and reusable UI components:
 
