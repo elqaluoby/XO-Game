@@ -10,7 +10,7 @@ A polished, modern, and minimal **Tic-Tac-Toe (XO)** game built with **Flutter**
 
 ---
 
-## 📱 Screenshots
+## 📱 Screenshots 
 
 <div align="center">
   <table>
