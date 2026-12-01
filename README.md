@@ -102,7 +102,7 @@ flutter --version
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/xo_game.git
+   git clone https://github.com/elqaluoby/xo_game.git
    cd xo_game
    ```
 
